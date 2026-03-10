@@ -45,7 +45,7 @@
             background-image: url('images/imgi_29_fundo.jpg');
             background-size: cover; 
             background-position: center left; 
-            opacity: 0.15; 
+            opacity: 0.12; 
             z-index: 0;
         }
         .hero-container { position: relative; z-index: 10; }
@@ -56,9 +56,9 @@
             background: #ffffff;
             border-radius: 2rem;
             box-shadow: 0 15px 40px rgba(0, 0, 0, 0.05);
-            border: 1px solid rgba(0,0,0,0.02);
+            border: 1px solid rgba(0,0,0,0.03);
             padding: 2rem;
-            max-width: 480px;
+            width: 100%;
         }
         
         .brand-bg { background-color: #239F47; }
@@ -77,7 +77,7 @@
 
         @keyframes float {
             0% { transform: translateY(0px); }
-            50% { transform: translateY(-15px); }
+            50% { transform: translateY(-12px); }
             100% { transform: translateY(0px); }
         }
         .float-anim { animation: float 5s ease-in-out infinite; }
@@ -89,10 +89,9 @@
 </head>
 <body class="text-gray-800">
 
-    <!-- Header updated with Brand Green Background to make White Logo visible -->
     <header class="brand-bg sticky top-0 z-50 border-b border-white/10 shadow-lg">
-        <div class="container mx-auto flex justify-center py-5 px-4">
-            <img src="images/vitalislim-logo.png" alt="VitaliSlim Logo" class="h-10 md:h-11 w-auto brightness-0 invert">
+        <div class="container mx-auto flex justify-center py-4 px-4">
+            <img src="images/vitalislim-logo.png" alt="VitaliSlim Logo" class="h-9 md:h-11 w-auto">
         </div>
     </header>
 
@@ -100,13 +99,13 @@
         <section id="order" class="hero-section-bg" aria-label="Order Section">
             <div class="hero-overlay-img"></div>
             
-            <div class="container mx-auto px-6 py-12 lg:py-20 hero-container">
-                <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="container mx-auto px-6 py-10 lg:py-20 hero-container">
+                <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
                     
-                    <!-- Left Column: All Text Content & CTA -->
-                    <div class="lg:col-span-7 text-left reveal order-2 lg:order-1">
+                    <!-- Text Content (Order 1 for Mobile/Desktop) -->
+                    <div class="lg:col-span-7 text-left reveal flex flex-col items-center lg:items-start order-1">
                         <!-- Rating Badge -->
-                        <div class="bg-white/80 backdrop-blur shadow-sm border border-gray-100 rounded-full px-4 py-1.5 mb-8 inline-flex items-center gap-3">
+                        <div class="bg-white/80 backdrop-blur shadow-sm border border-gray-100 rounded-full px-4 py-1.5 mb-6 inline-flex items-center gap-3">
                             <div class="flex items-center gap-1.5">
                                 <span class="font-bold text-sm text-gray-900">4.9/5</span>
                                 <div class="flex items-center">
@@ -122,42 +121,49 @@
                         </div>
 
                         <!-- HEADLINE -->
-                        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6 leading-[1.15] tracking-tight text-gray-900">
+                        <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold mb-4 lg:mb-6 leading-[1.2] tracking-tight text-gray-900 text-center lg:text-left">
                             Less Belly Fat,<br> More Energy and<br> Real Control
                         </h1>
                         
                         <!-- SUBHEAD -->
-                        <p class="text-lg md:text-xl mb-10 text-gray-500 leading-relaxed max-w-xl font-medium">
+                        <p class="text-base md:text-xl mb-8 lg:mb-10 text-gray-500 leading-relaxed max-w-xl font-medium text-center lg:text-left">
                             Feel the difference with a simple daily routine. VitaliSlim helps reduce cravings, support metabolism, and promote healthy digestion for better weight management.
                         </p>
+
+                        <!-- MOBILE ONLY PRODUCT IMAGE: Moved here for better flow -->
+                        <div class="lg:hidden flex justify-center items-center w-full mb-8">
+                             <img src="images/vitalislim1.png" 
+                                 alt="VitaliSlim Bottle" 
+                                 class="w-full max-w-[240px] h-auto drop-shadow-[0_30px_30px_rgba(0,0,0,0.1)] float-anim">
+                        </div>
                         
                         <!-- CHECKLIST -->
-                        <div class="space-y-5 mb-10">
+                        <div class="space-y-4 mb-8 lg:mb-10 w-full lg:w-auto">
                             <div class="flex items-center gap-4">
-                                <div class="brand-bg rounded-full p-1 shadow-sm">
+                                <div class="brand-bg rounded-full p-1 shadow-sm flex-shrink-0">
                                     <i data-feather="check" class="text-white w-3.5 h-3.5" stroke-width="4"></i>
                                 </div>
-                                <span class="text-gray-700 font-semibold text-base">Helps control appetite and reduce cravings</span>
+                                <span class="text-gray-700 font-semibold text-sm md:text-base">Helps control appetite and reduce cravings</span>
                             </div>
                             <div class="flex items-center gap-4">
-                                <div class="brand-bg rounded-full p-1 shadow-sm">
+                                <div class="brand-bg rounded-full p-1 shadow-sm flex-shrink-0">
                                     <i data-feather="check" class="text-white w-3.5 h-3.5" stroke-width="4"></i>
                                 </div>
-                                <span class="text-gray-700 font-semibold text-base">11 science-backed natural ingredients</span>
+                                <span class="text-gray-700 font-semibold text-sm md:text-base">11 science-backed natural ingredients</span>
                             </div>
                             <div class="flex items-center gap-4">
-                                <div class="brand-bg rounded-full p-1 shadow-sm">
+                                <div class="brand-bg rounded-full p-1 shadow-sm flex-shrink-0">
                                     <i data-feather="check" class="text-white w-3.5 h-3.5" stroke-width="4"></i>
                                 </div>
-                                <span class="text-gray-700 font-semibold text-base">60-day risk-free guarantee</span>
+                                <span class="text-gray-700 font-semibold text-sm md:text-base">60-day risk-free guarantee</span>
                             </div>
                         </div>
 
-                        <!-- Country Selection (Now here after the guarantee) -->
-                        <div class="cta-box border border-gray-100">
-                            <p class="font-bold text-gray-400 uppercase tracking-widest text-[11px] mb-5">Choose your country to activate offer:</p>
+                        <!-- Country Selection Card -->
+                        <div class="cta-box border border-gray-100 max-w-lg">
+                            <p class="font-bold text-gray-400 uppercase tracking-widest text-[10px] mb-5 text-center lg:text-left">Choose your country to activate offer:</p>
                             
-                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                                 <a href="https://mwebora.com/12234/375/7/??" class="btn-shine flex items-center justify-between px-5 py-3.5 brand-bg text-white rounded-xl font-bold text-sm">
                                     <span>United States</span>
                                     <i data-feather="chevron-right" class="w-4 h-4"></i>
@@ -176,22 +182,21 @@
                                 </a>
                             </div>
 
-                            <div class="mt-6 flex items-center gap-5 opacity-40 grayscale">
-                                <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Visa_Inc._logo.svg" class="h-3" alt="Visa">
-                                <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg" class="h-5" alt="Mastercard">
-                                <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg" class="h-3.5" alt="Paypal">
+                            <div class="mt-6 flex justify-center lg:justify-start items-center gap-5 opacity-40 grayscale">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Visa_Inc._logo.svg" class="h-2.5" alt="Visa">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg" class="h-4" alt="Mastercard">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg" class="h-3" alt="Paypal">
                             </div>
                         </div>
                     </div>
 
-                    <!-- Right Column: Product Image Only -->
-                    <div class="lg:col-span-5 flex justify-center items-center reveal order-1 lg:order-2">
+                    <!-- DESKTOP ONLY PRODUCT IMAGE -->
+                    <div class="lg:col-span-5 hidden lg:flex justify-center items-center reveal order-2">
                         <div class="relative flex justify-center items-center">
-                            <!-- Subtle Glow Background -->
                             <div class="absolute w-[400px] h-[400px] brand-bg/5 rounded-full blur-[80px] -z-10"></div>
                             <img src="images/vitalislim1.png" 
                                  alt="VitaliSlim Bottle" 
-                                 class="w-full max-w-[340px] md:max-w-[420px] h-auto drop-shadow-[0_45px_45px_rgba(0,0,0,0.12)] float-anim">
+                                 class="w-full max-w-[420px] h-auto drop-shadow-[0_45px_45px_rgba(0,0,0,0.12)] float-anim">
                         </div>
                     </div>
                     
@@ -200,40 +205,40 @@
         </section>
     </main>
 
-    <footer class="bg-[#0a0d14] text-gray-400 py-20 border-t border-gray-900">
+    <footer class="bg-[#0a0d14] text-gray-400 py-16 lg:py-20 border-t border-gray-900">
         <div class="container mx-auto px-6 text-center text-sm">
-            <img src="images/vitalislim-logo.png" alt="VitaliSlim" class="h-8 mx-auto mb-6 opacity-60 brightness-0 invert">
+            <img src="images/vitalislim-logo.png" alt="VitaliSlim" class="h-7 mx-auto mb-6 opacity-60">
             
-            <div class="flex justify-center mb-12">
+            <div class="flex justify-center mb-10">
                 <div class="inline-flex items-center gap-2 bg-white/5 border border-white/10 px-5 py-2 rounded-full">
                     <i data-feather="shield" class="w-4 h-4 text-[#239F47]"></i>
-                    <span class="text-[10px] font-bold uppercase tracking-widest text-gray-300">Authorized VitaliSlim Global Retailer</span>
+                    <span class="text-[9px] font-bold uppercase tracking-widest text-gray-300">Authorized VitaliSlim Global Retailer</span>
                 </div>
             </div>
             
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-16 text-[12px] max-w-5xl mx-auto text-left border-y border-white/5 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 mb-16 text-[11px] max-w-5xl mx-auto text-center lg:text-left border-y border-white/5 py-12">
                 <div class="space-y-4">
-                    <p class="text-white uppercase font-black text-[10px] tracking-widest">Returns Address</p>
+                    <p class="text-white uppercase font-black text-[9px] tracking-widest">Returns Address</p>
                     <p class="leading-relaxed">19655 East 35th Drive, Suite #100<br>Aurora, CO. 80011, USA</p>
                 </div>
                 <div class="space-y-4">
-                    <p class="text-white uppercase font-black text-[10px] tracking-widest">Contact Us</p>
+                    <p class="text-white uppercase font-black text-[9px] tracking-widest">Contact Us</p>
                     <p class="leading-relaxed">Order Support: (302) 200-3480<br>support@infinityhealthlabs.com</p>
                 </div>
                 <div class="space-y-4">
-                    <p class="text-white uppercase font-black text-[10px] tracking-widest">Satisfaction</p>
+                    <p class="text-white uppercase font-black text-[9px] tracking-widest">Satisfaction</p>
                     <p class="leading-relaxed">60-Day Risk-Free Guarantee<br>Premium Natural Formula</p>
                 </div>
             </div>
             
-            <div class="flex justify-center flex-wrap gap-x-10 gap-y-5 mb-12 text-[11px] font-bold uppercase tracking-widest">
+            <div class="flex justify-center flex-wrap gap-x-8 gap-y-4 mb-10 text-[10px] font-bold uppercase tracking-widest">
                 <button onclick="openModal('terms')" class="hover:text-white transition-colors">Terms & Conditions</button>
                 <button onclick="openModal('privacy')" class="hover:text-white transition-colors">Privacy Policy</button>
                 <button onclick="openModal('shipping')" class="hover:text-white transition-colors">Shipping Policy</button>
                 <button onclick="openModal('returns')" class="hover:text-white transition-colors">Refund Policy</button>
             </div>
 
-            <div class="text-[11px] text-gray-600 max-w-3xl mx-auto space-y-5 leading-relaxed">
+            <div class="text-[10px] text-gray-600 max-w-3xl mx-auto space-y-4 leading-relaxed">
                 <p>This site is not a part of Google™ or Meta Inc. VitaliSlim™ is a premium weight management product. Results may vary based on individual metabolism and consistency.</p>
                 <p class="opacity-50">&copy; 2025 VitaliSlim. All rights reserved.</p>
             </div>
@@ -245,18 +250,18 @@
         <div class="fixed inset-0 bg-black/80 backdrop-blur-sm transition-opacity" onclick="closeModal()"></div>
         <div class="fixed inset-0 z-10 overflow-y-auto">
             <div class="flex min-h-full items-center justify-center p-4">
-                <div class="relative transform overflow-hidden rounded-[2.5rem] bg-white text-left shadow-2xl transition-all sm:w-full sm:max-w-3xl max-h-[85vh] flex flex-col">
-                    <div class="bg-white px-10 py-8 border-b border-gray-100 flex justify-between items-center sticky top-0 z-20">
-                        <h3 class="text-xl font-extrabold text-gray-900 tracking-tight" id="modal-title">Legal Details</h3>
+                <div class="relative transform overflow-hidden rounded-[2rem] bg-white text-left shadow-2xl transition-all sm:w-full sm:max-w-2xl max-h-[80vh] flex flex-col">
+                    <div class="bg-white px-8 py-6 border-b border-gray-100 flex justify-between items-center sticky top-0 z-20">
+                        <h3 class="text-lg font-extrabold text-gray-900 tracking-tight" id="modal-title">Legal Details</h3>
                         <button type="button" onclick="closeModal()" class="rounded-full p-2 hover:bg-gray-100 transition-colors">
-                            <i data-feather="x" class="h-6 w-6"></i>
+                            <i data-feather="x" class="h-5 w-5"></i>
                         </button>
                     </div>
-                    <div class="px-10 py-10 overflow-y-auto bg-white policy-text">
+                    <div class="px-8 py-8 overflow-y-auto bg-white policy-text">
                         <div id="modal-content-area"></div>
                     </div>
-                    <div class="px-10 py-6 bg-gray-50 flex justify-end">
-                        <button type="button" onclick="closeModal()" class="brand-bg px-10 py-3 rounded-2xl text-sm font-bold text-white shadow-lg hover:opacity-90 transition-all">Close</button>
+                    <div class="px-8 py-5 bg-gray-50 flex justify-end">
+                        <button type="button" onclick="closeModal()" class="brand-bg px-8 py-2.5 rounded-xl text-sm font-bold text-white shadow-lg">Close</button>
                     </div>
                 </div>
             </div>
@@ -286,10 +291,6 @@
                     <p>This Agreement contains the complete terms and conditions that apply to you in joining, buying, and all other activities on our website. By using this site, you agree to be bound by these terms.</p>
                     <h4>USE OF THE SITE</h4>
                     <p>You must be 18 years or older to use our services. You are prohibited from posting false information, manipulating prices, or interfering with other users' listings.</p>
-                    <h4>PAYMENTS</h4>
-                    <p>VitaliSlim reserves the right to deny or cancel orders at its discretion, including for typographical errors or incorrect pricing.</p>
-                    <h4>CONTENT OWNERSHIP</h4>
-                    <p>All content on our website is owned by us or our suppliers. You may not copy or use any content without written permission from support@infinityhealthlabs.com.</p>
                 ` 
             },
             privacy: { 
@@ -297,10 +298,6 @@
                 content: `
                     <h4>DATA COLLECTION</h4>
                     <p>We collect personal information such as name, address, and billing details to manage your account and process orders. We use cookies to improve your user experience.</p>
-                    <h4>SECURITY</h4>
-                    <p>We implement strict security measures to protect your data, though we cannot guarantee 100% prevention of illegal third-party access.</p>
-                    <h4>CALIFORNIA RIGHTS</h4>
-                    <p>California residents may request information regarding third-party sharing by emailing support@infinityhealthlabs.com with "California Privacy Request".</p>
                 ` 
             },
             shipping: { 
@@ -308,12 +305,6 @@
                 content: `
                     <h4>PROCESS</h4>
                     <p>Orders are shipped automatically after payment confirmation. You will receive a tracking number within 60 hours.</p>
-                    <h4>ESTIMATED TIMES</h4>
-                    <ul>
-                        <li><strong>USA:</strong> 5-7 business days.</li>
-                        <li><strong>International:</strong> 10-15 business days.</li>
-                    </ul>
-                    <p>Shipping is currently FREE for all qualified orders today.</p>
                 ` 
             },
             returns: { 
@@ -321,9 +312,6 @@
                 content: `
                     <h4>60-DAY GUARANTEE</h4>
                     <p>If you aren't 100% satisfied, you can request a full refund within 60 days of the shipping date. Bottles must be returned to our warehouse.</p>
-                    <h4>RETURN ADDRESS</h4>
-                    <p>19655 East 35th Drive, Suite #100, Aurora, CO. 80011, USA.</p>
-                    <p>Please note that return shipping costs are the responsibility of the customer.</p>
                 ` 
             }
         };
