@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-US">
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     
     <!-- SEO HEAD -->
-    <title id="meta-title">VitaliSlim™ – Less Belly Fat, More Energy | 70% Discount Today</title>
-    <meta name="description" id="meta-desc" content="VitaliSlim™: A daily routine with 11 science-backed natural ingredients to help reduce cravings, support metabolism, and promote healthy digestion. 60-day risk-free guarantee." />
-    <meta name="keywords" id="meta-keywords" content="VitaliSlim, VitaliSlim Tea, Weight Management, Metabolism Support, Reduce Cravings, Belly Fat, Energy, Digestion, Natural Ingredients" />
+    <title>VitaliSlim™ – Less Belly Fat, More Energy | 70% Discount Today</title>
+    <meta name="description" content="VitaliSlim™: A daily routine with 11 science-backed natural ingredients to help reduce cravings, support metabolism, and promote healthy digestion. 60-day risk-free guarantee." />
+    <meta name="keywords" content="VitaliSlim, VitaliSlim Tea, Weight Management, Metabolism Support, Reduce Cravings, Belly Fat, Energy, Digestion, Natural Ingredients" />
     <meta name="robots" content="index,follow" />
     <link rel="canonical" href="https://vitalislim.com/" />
 
@@ -34,62 +34,52 @@
         .star-filled { color: #f59e0b; fill: #f59e0b; }
         .hero-section-bg { 
             position: relative; 
-            background-color: #f7faf8; 
+            background-color: #ffffff; 
             overflow: hidden; 
-            min-height: 85vh; 
+            min-height: 90vh; 
             display: flex; 
             align-items: center; 
         }
         .hero-overlay-img {
             position: absolute; top: 0; left: 0; width: 100%; height: 100%;
             background-image: url('images/imgi_29_fundo.jpg');
-            background-size: cover; background-position: center; opacity: 0.2; z-index: 0;
+            background-size: cover; 
+            background-position: center left; 
+            opacity: 0.15; 
+            z-index: 0;
         }
         .hero-container { position: relative; z-index: 10; }
         .reveal { opacity: 0; transform: translateY(20px); transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1); }
         .reveal.active { opacity: 1; transform: translateY(0); }
         
-        .glass-panel {
-            background: rgba(255, 255, 255, 0.7); 
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px); 
-            border: 1px solid rgba(255, 255, 255, 0.8);
-            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.04);
+        .cta-card {
+            background: #ffffff;
+            border-radius: 2rem;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+            border: 1px solid rgba(0,0,0,0.03);
         }
-        .modal-open { overflow: hidden; }
         
-        /* Cor VitaliSlim: #239F47 */
         .brand-bg { background-color: #239F47; }
         .brand-text { color: #239F47; }
-        .brand-border { border-color: #239F47; }
         
         .btn-shine {
             position: relative;
             overflow: hidden;
+            transition: all 0.3s ease;
         }
-        .btn-shine::after {
-            content: '';
-            position: absolute;
-            top: -50%;
-            left: -50%;
-            width: 200%;
-            height: 200%;
-            background: linear-gradient(45deg, transparent, rgba(255,255,255,0.3), transparent);
-            transform: rotate(45deg);
-            transition: 0.5s;
-        }
-        .btn-shine:hover::after {
-            left: 100%;
+        .btn-shine:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(35, 159, 71, 0.2);
+            opacity: 0.95;
         }
 
         @keyframes float {
             0% { transform: translateY(0px); }
-            50% { transform: translateY(-10px); }
+            50% { transform: translateY(-15px); }
             100% { transform: translateY(0px); }
         }
-        .float-anim { animation: float 4s ease-in-out infinite; }
+        .float-anim { animation: float 5s ease-in-out infinite; }
         
-        /* Typography for policies */
         .policy-text h4 { font-weight: 800; font-size: 1rem; color: #111; margin-top: 1.5rem; margin-bottom: 0.5rem; text-transform: uppercase; }
         .policy-text p { margin-bottom: 1rem; font-size: 0.875rem; line-height: 1.6; }
         .policy-text ul { list-style-type: disc; padding-left: 1.5rem; margin-bottom: 1rem; font-size: 0.875rem; }
@@ -97,9 +87,9 @@
 </head>
 <body class="text-gray-800">
 
-    <header class="sticky top-0 bg-white/90 backdrop-blur-md z-40 border-b border-gray-100 transition-all duration-300">
-        <div class="container mx-auto flex justify-center items-center py-4 px-4">
-            <img src="images/vitalislim-logo.png" alt="VitaliSlim Logo" class="h-10 md:h-12 w-auto">
+    <header class="bg-white/80 backdrop-blur-md sticky top-0 z-50 border-b border-gray-50">
+        <div class="container mx-auto flex justify-center py-5 px-4">
+            <img src="images/vitalislim-logo.png" alt="VitaliSlim Logo" class="h-10 md:h-11 w-auto">
         </div>
     </header>
 
@@ -107,162 +97,162 @@
         <section id="order" class="hero-section-bg" aria-label="Order Section">
             <div class="hero-overlay-img"></div>
             
-            <div class="container mx-auto px-6 py-12 md:py-20 hero-container">
-                <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div class="container mx-auto px-6 py-12 lg:py-20 hero-container">
+                <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                     
-                    <div class="text-center md:text-left reveal">
+                    <!-- Left Column: Text Content -->
+                    <div class="lg:col-span-7 text-left reveal order-2 lg:order-1">
                         <!-- Rating Badge -->
-                        <div class="glass-panel rounded-full px-4 py-2 mb-8 inline-flex items-center gap-3 mx-auto md:mx-0">
-                            <div class="flex items-center gap-1">
-                                <span class="font-bold text-sm">4.9/5</span>
+                        <div class="bg-white/80 backdrop-blur shadow-sm border border-gray-100 rounded-full px-4 py-1.5 mb-8 inline-flex items-center gap-3">
+                            <div class="flex items-center gap-1.5">
+                                <span class="font-bold text-sm text-gray-900">4.9/5</span>
                                 <div class="flex items-center">
-                                    <i class="star-filled w-3.5 h-3.5" data-feather="star"></i>
-                                    <i class="star-filled w-3.5 h-3.5" data-feather="star"></i>
-                                    <i class="star-filled w-3.5 h-3.5" data-feather="star"></i>
-                                    <i class="star-filled w-3.5 h-3.5" data-feather="star"></i>
-                                    <i class="star-filled w-3.5 h-3.5" data-feather="star"></i>
+                                    <i class="star-filled w-3 h-3" data-feather="star"></i>
+                                    <i class="star-filled w-3 h-3" data-feather="star"></i>
+                                    <i class="star-filled w-3 h-3" data-feather="star"></i>
+                                    <i class="star-filled w-3 h-3" data-feather="star"></i>
+                                    <i class="star-filled w-3 h-3" data-feather="star"></i>
                                 </div>
                             </div>
-                            <div class="w-px h-3 bg-gray-300"></div>
-                            <span class="text-[10px] font-bold uppercase tracking-widest text-gray-500" data-i18n="offer">LIMITED OFFER: 70% OFF</span>
+                            <div class="w-px h-3 bg-gray-200"></div>
+                            <span class="text-[10px] font-bold uppercase tracking-widest text-gray-400">Limited Offer: 70% Off</span>
                         </div>
 
                         <!-- HEADLINE -->
-                        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6 leading-[1.1] tracking-tight text-gray-900" data-i18n="h1">
+                        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6 leading-[1.15] tracking-tight text-gray-900">
                             Less Belly Fat,<br> More Energy and<br> Real Control
                         </h1>
                         
                         <!-- SUBHEAD -->
-                        <p class="text-lg md:text-xl mb-10 text-gray-600 leading-relaxed max-w-lg font-medium" data-i18n="p-hero">
+                        <p class="text-lg md:text-xl mb-10 text-gray-500 leading-relaxed max-w-xl font-medium">
                             Feel the difference with a simple daily routine. VitaliSlim helps reduce cravings, support metabolism, and promote healthy digestion for better weight management.
                         </p>
                         
                         <!-- CHECKLIST -->
-                        <div class="w-full max-w-md space-y-4 mb-10">
-                            <div class="flex items-center gap-4 group">
-                                <div class="brand-bg rounded-full p-1.5 shadow-sm group-hover:scale-110 transition-transform">
-                                    <i data-feather="check" class="text-white w-4 h-4" stroke-width="4"></i>
+                        <div class="space-y-5 mb-10">
+                            <div class="flex items-center gap-4">
+                                <div class="brand-bg rounded-full p-1 shadow-sm">
+                                    <i data-feather="check" class="text-white w-3.5 h-3.5" stroke-width="4"></i>
                                 </div>
-                                <span class="text-gray-700 font-semibold text-sm sm:text-base" data-i18n="list-1">Helps control appetite and reduce cravings</span>
+                                <span class="text-gray-700 font-semibold text-base">Helps control appetite and reduce cravings</span>
                             </div>
-                            <div class="flex items-center gap-4 group">
-                                <div class="brand-bg rounded-full p-1.5 shadow-sm group-hover:scale-110 transition-transform">
-                                    <i data-feather="check" class="text-white w-4 h-4" stroke-width="4"></i>
+                            <div class="flex items-center gap-4">
+                                <div class="brand-bg rounded-full p-1 shadow-sm">
+                                    <i data-feather="check" class="text-white w-3.5 h-3.5" stroke-width="4"></i>
                                 </div>
-                                <span class="text-gray-700 font-semibold text-sm sm:text-base" data-i18n="list-2">11 science-backed natural ingredients</span>
+                                <span class="text-gray-700 font-semibold text-base">11 science-backed natural ingredients</span>
                             </div>
-                            <div class="flex items-center gap-4 group">
-                                <div class="brand-bg rounded-full p-1.5 shadow-sm group-hover:scale-110 transition-transform">
-                                    <i data-feather="check" class="text-white w-4 h-4" stroke-width="4"></i>
+                            <div class="flex items-center gap-4">
+                                <div class="brand-bg rounded-full p-1 shadow-sm">
+                                    <i data-feather="check" class="text-white w-3.5 h-3.5" stroke-width="4"></i>
                                 </div>
-                                <span class="text-gray-700 font-semibold text-sm sm:text-base" data-i18n="list-3">60-day risk-free guarantee</span>
+                                <span class="text-gray-700 font-semibold text-base">60-day risk-free guarantee</span>
                             </div>
                         </div>
                     </div>
 
-                    <div class="flex flex-col gap-8 reveal">
-                        <!-- Product Visual -->
-                        <div class="relative flex justify-center">
-                            <div class="absolute inset-0 bg-[#239F47]/10 rounded-full blur-3xl transform scale-110 -z-10"></div>
+                    <!-- Right Column: Visual & CTA Box -->
+                    <div class="lg:col-span-5 flex flex-col gap-6 reveal order-1 lg:order-2 items-center">
+                        <!-- Product Bottle -->
+                        <div class="relative w-full flex justify-center -mb-16 z-20">
                             <img src="images/vitalislim1.png" 
-                                 alt="VitaliSlim Package" 
-                                 class="w-full max-w-[340px] h-auto drop-shadow-2xl float-anim">
+                                 alt="VitaliSlim Bottle" 
+                                 class="w-full max-w-[280px] h-auto drop-shadow-[0_35px_35px_rgba(0,0,0,0.15)] float-anim">
                         </div>
 
-                        <div class="glass-panel p-8 rounded-3xl border border-gray-100 shadow-xl">
-                            <p class="text-center font-black text-gray-900 uppercase tracking-widest text-xs mb-6" data-i18n="choose">Choose your country:</p>
+                        <!-- Country Selection Card -->
+                        <div class="cta-card w-full p-8 pt-20">
+                            <p class="text-center font-bold text-gray-400 uppercase tracking-widest text-[11px] mb-6">Choose your country:</p>
                             
-                            <div class="grid grid-cols-1 gap-3">
-                                <a href="https://mwebora.com/12234/375/7/??" class="btn-shine flex items-center justify-between px-8 py-4 brand-bg text-white rounded-2xl font-bold transition-all hover:shadow-lg hover:-translate-y-1">
-                                    <span data-i18n="us">United States</span>
-                                    <i data-feather="chevron-right" class="w-5 h-5"></i>
+                            <div class="grid grid-cols-1 gap-3.5">
+                                <a href="https://mwebora.com/12234/375/7/??" class="btn-shine flex items-center justify-between px-6 py-4 brand-bg text-white rounded-xl font-bold text-sm">
+                                    <span>United States</span>
+                                    <i data-feather="chevron-right" class="w-4 h-4"></i>
                                 </a>
-                                <a href="https://mwebora.com/12234/375/7/??" class="btn-shine flex items-center justify-between px-8 py-4 brand-bg text-white rounded-2xl font-bold transition-all hover:shadow-lg hover:-translate-y-1">
-                                    <span data-i18n="ca">Canada</span>
-                                    <i data-feather="chevron-right" class="w-5 h-5"></i>
+                                <a href="https://mwebora.com/12234/375/7/??" class="btn-shine flex items-center justify-between px-6 py-4 brand-bg text-white rounded-xl font-bold text-sm">
+                                    <span>Canada</span>
+                                    <i data-feather="chevron-right" class="w-4 h-4"></i>
                                 </a>
-                                <a href="https://mwebora.com/12234/375/7/??" class="btn-shine flex items-center justify-between px-8 py-4 brand-bg text-white rounded-2xl font-bold transition-all hover:shadow-lg hover:-translate-y-1">
-                                    <span data-i18n="au">Australia</span>
-                                    <i data-feather="chevron-right" class="w-5 h-5"></i>
+                                <a href="https://mwebora.com/12234/375/7/??" class="btn-shine flex items-center justify-between px-6 py-4 brand-bg text-white rounded-xl font-bold text-sm">
+                                    <span>Australia</span>
+                                    <i data-feather="chevron-right" class="w-4 h-4"></i>
                                 </a>
-                                <a href="https://mwebora.com/12234/375/7/??" class="btn-shine flex items-center justify-between px-8 py-4 brand-bg text-white rounded-2xl font-bold transition-all hover:shadow-lg hover:-translate-y-1">
-                                    <span data-i18n="uk">United Kingdom</span>
-                                    <i data-feather="chevron-right" class="w-5 h-5"></i>
+                                <a href="https://mwebora.com/12234/375/7/??" class="btn-shine flex items-center justify-between px-6 py-4 brand-bg text-white rounded-xl font-bold text-sm">
+                                    <span>United Kingdom</span>
+                                    <i data-feather="chevron-right" class="w-4 h-4"></i>
                                 </a>
                             </div>
 
-                            <div class="mt-6 flex justify-center items-center gap-4 opacity-50">
-                                <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Visa_Inc._logo.svg" class="h-4" alt="Visa">
-                                <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg" class="h-6" alt="Mastercard">
-                                <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg" class="h-4" alt="Paypal">
+                            <div class="mt-8 flex justify-center items-center gap-5 opacity-40 grayscale hover:grayscale-0 transition-all">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Visa_Inc._logo.svg" class="h-3" alt="Visa">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg" class="h-5" alt="Mastercard">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg" class="h-3.5" alt="Paypal">
                             </div>
                         </div>
                     </div>
+                    
                 </div>
             </div>
         </section>
     </main>
 
-    <footer class="bg-gray-950 text-gray-400 py-16 border-t border-gray-950">
+    <footer class="bg-[#0a0d14] text-gray-400 py-20 border-t border-gray-900">
         <div class="container mx-auto px-6 text-center text-sm">
-            <img src="images/vitalislim-logo.png" alt="VitaliSlim" class="h-8 mx-auto mb-6 opacity-80 brightness-0 invert">
+            <img src="images/vitalislim-logo.png" alt="VitaliSlim" class="h-8 mx-auto mb-6 opacity-60 brightness-0 invert">
             
-            <div class="flex justify-center mb-10">
-                <div class="inline-flex items-center gap-2 bg-white/5 border border-white/10 px-4 py-1.5 rounded-full">
-                    <i data-feather="check-circle" class="w-4 h-4 text-[#239F47]"></i>
-                    <span class="text-[10px] font-bold uppercase tracking-wider text-gray-300" data-i18n="auth-retailer">Authorized VitaliSlim Global Retailer</span>
+            <div class="flex justify-center mb-12">
+                <div class="inline-flex items-center gap-2 bg-white/5 border border-white/10 px-5 py-2 rounded-full">
+                    <i data-feather="shield" class="w-4 h-4 text-[#239F47]"></i>
+                    <span class="text-[10px] font-bold uppercase tracking-widest text-gray-300">Authorized VitaliSlim Global Retailer</span>
                 </div>
             </div>
             
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12 text-[11px] max-w-4xl mx-auto border-y border-white/5 py-8">
-                <div>
-                    <p class="text-white uppercase font-black text-[9px] mb-2 tracking-widest">Returns Address</p>
-                    <p>19655 East 35th Drive, Suite #100</p>
-                    <p>Aurora, CO. 80011, USA</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-16 text-[12px] max-w-5xl mx-auto text-left border-y border-white/5 py-12">
+                <div class="space-y-4">
+                    <p class="text-white uppercase font-black text-[10px] tracking-widest">Returns Address</p>
+                    <p class="leading-relaxed">19655 East 35th Drive, Suite #100<br>Aurora, CO. 80011, USA</p>
                 </div>
-                <div>
-                    <p class="text-white uppercase font-black text-[9px] mb-2 tracking-widest">Contact Us</p>
-                    <p>Order Support: (302) 200-3480</p>
-                    <p>support@infinityhealthlabs.com</p>
+                <div class="space-y-4">
+                    <p class="text-white uppercase font-black text-[10px] tracking-widest">Contact Us</p>
+                    <p class="leading-relaxed">Order Support: (302) 200-3480<br>support@infinityhealthlabs.com</p>
                 </div>
-                <div>
-                    <p class="text-white uppercase font-black text-[9px] mb-2 tracking-widest">Satisfaction</p>
-                    <p>60-Day Risk-Free Guarantee</p>
-                    <p>Authorized Retailer</p>
+                <div class="space-y-4">
+                    <p class="text-white uppercase font-black text-[10px] tracking-widest">Satisfaction</p>
+                    <p class="leading-relaxed">60-Day Risk-Free Guarantee<br>Premium Natural Formula</p>
                 </div>
             </div>
             
-            <div class="flex justify-center flex-wrap gap-x-8 gap-y-4 mb-12 text-[10px] font-bold uppercase tracking-widest">
+            <div class="flex justify-center flex-wrap gap-x-10 gap-y-5 mb-12 text-[11px] font-bold uppercase tracking-widest">
                 <button onclick="openModal('terms')" class="hover:text-white transition-colors">Terms & Conditions</button>
                 <button onclick="openModal('privacy')" class="hover:text-white transition-colors">Privacy Policy</button>
                 <button onclick="openModal('shipping')" class="hover:text-white transition-colors">Shipping Policy</button>
                 <button onclick="openModal('returns')" class="hover:text-white transition-colors">Refund Policy</button>
             </div>
 
-            <div class="text-[10px] text-gray-600 max-w-2xl mx-auto space-y-4 leading-relaxed">
-                <p>This site is not a part of Google™ or Meta Inc. VitaliSlim™ is a premium product. Results may vary by individual. These statements have not been evaluated by the FDA.</p>
-                <p>&copy; 2025 VitaliSlim. All rights reserved.</p>
+            <div class="text-[11px] text-gray-600 max-w-3xl mx-auto space-y-5 leading-relaxed">
+                <p>This site is not a part of Google™ or Meta Inc. VitaliSlim™ is a premium weight management product. Results may vary based on individual metabolism and consistency.</p>
+                <p class="opacity-50">&copy; 2025 VitaliSlim. All rights reserved.</p>
             </div>
         </div>
     </footer>
 
     <!-- MODAL -->
     <div id="policy-modal" class="fixed inset-0 z-[100] hidden" aria-labelledby="modal-title" role="dialog" aria-modal="true">
-        <div class="fixed inset-0 bg-black/70 backdrop-blur-md transition-opacity" onclick="closeModal()"></div>
+        <div class="fixed inset-0 bg-black/80 backdrop-blur-sm transition-opacity" onclick="closeModal()"></div>
         <div class="fixed inset-0 z-10 overflow-y-auto">
             <div class="flex min-h-full items-center justify-center p-4">
-                <div class="relative transform overflow-hidden rounded-3xl bg-white text-left shadow-2xl transition-all sm:w-full sm:max-w-3xl max-h-[85vh] flex flex-col">
-                    <div class="bg-white px-8 py-6 border-b border-gray-100 flex justify-between items-center sticky top-0 z-20">
-                        <h3 class="text-lg font-extrabold text-gray-900 tracking-tight" id="modal-title">Legal Details</h3>
+                <div class="relative transform overflow-hidden rounded-[2.5rem] bg-white text-left shadow-2xl transition-all sm:w-full sm:max-w-3xl max-h-[85vh] flex flex-col">
+                    <div class="bg-white px-10 py-8 border-b border-gray-100 flex justify-between items-center sticky top-0 z-20">
+                        <h3 class="text-xl font-extrabold text-gray-900 tracking-tight" id="modal-title">Legal Details</h3>
                         <button type="button" onclick="closeModal()" class="rounded-full p-2 hover:bg-gray-100 transition-colors">
-                            <i data-feather="x" class="h-5 w-5"></i>
+                            <i data-feather="x" class="h-6 w-6"></i>
                         </button>
                     </div>
-                    <div class="px-8 py-8 overflow-y-auto bg-white policy-text">
+                    <div class="px-10 py-10 overflow-y-auto bg-white policy-text">
                         <div id="modal-content-area"></div>
                     </div>
-                    <div class="px-8 py-6 bg-gray-50 flex justify-end">
-                        <button type="button" onclick="closeModal()" class="brand-bg px-8 py-2.5 rounded-xl text-sm font-bold text-white shadow-md hover:opacity-90 transition-all">Close</button>
+                    <div class="px-10 py-6 bg-gray-50 flex justify-end">
+                        <button type="button" onclick="closeModal()" class="brand-bg px-10 py-3 rounded-2xl text-sm font-bold text-white shadow-lg hover:opacity-90 transition-all">Close</button>
                     </div>
                 </div>
             </div>
@@ -280,34 +270,6 @@
 
         document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
-        const translations = {
-            pt: {
-                title: "VitaliSlim™ – 70% de Desconto Hoje | Menos Gordura Abdominal",
-                offer: "OFERTA LIMITADA: 70% OFF",
-                h1: "Menos Gordura,<br> Mais Energia e<br> Controle Real",
-                "p-hero": "Sinta a diferença com uma rotina diária simples. VitaliSlim ajuda a reduzir desejos e apoia o metabolismo.",
-                choose: "Escolha seu país:",
-                us: "Estados Unidos", ca: "Canadá", au: "Austrália", uk: "Reino Unido",
-                "list-1": "Ajuda a controlar o apetite e reduzir desejos",
-                "list-2": "11 ingredientes naturais comprovados",
-                "list-3": "60 dias de garantia sem riscos"
-            }
-        };
-
-        function setLang(lang) {
-            const dict = translations[lang];
-            document.querySelectorAll('[data-i18n]').forEach(el => {
-                const key = el.getAttribute('data-i18n');
-                if (dict && dict[key]) el.innerHTML = dict[key];
-            });
-            document.documentElement.lang = lang;
-        }
-
-        window.addEventListener('DOMContentLoaded', () => {
-            const userLang = navigator.language.split('-')[0];
-            if (translations[userLang]) setLang(userLang);
-        });
-
         const modal = document.getElementById('policy-modal');
         const modalTitle = document.getElementById('modal-title');
         const modalContent = document.getElementById('modal-content-area');
@@ -317,65 +279,47 @@
                 title: "Terms & Conditions", 
                 content: `
                     <h4>INTRODUCTION</h4>
-                    <p>This Agreement contains the complete terms and conditions that apply to you in joining, buying, bidding, selling and all other activities you will make in our website. By using or shopping from this Web site, you agree to be bound by its terms of use and shall comply thereof. Amendments to this agreement can be made and effected by us from time to time without specific notice to you.</p>
-                    <h4>USE OF THE SITE & PROHIBITIONS</h4>
-                    <p>The Site allows you to post offers, sell, advertise, bid and shop online. However, you are prohibited to: (a) use our sites if you are under 18; (b) maneuvers the price of any item; (c) Maneuvering the price of any item or interfere with other users’ listings; (f) post false, inaccurate, misleading, defamatory, or libelous content.</p>
-                    <h4>PAYMENTS AND PROCESSES OF INVOICES</h4>
-                    <p>VitaliSlim has the sole discretion to provide the terms of payment. Unless credit term has been agreed upon, payment for the products shall be made by credit card, paypal or wire transfers. VitaliSlim reserves the right to cancel any orders arising from pricing or typographical errors.</p>
-                    <h4>RISK OF LOSS</h4>
-                    <p>All items purchased from our website are made pursuant to a shipment contract. The risk of loss and title for such items pass to you upon our delivery to the carrier.</p>
-                    <h4>FRAUD</h4>
-                    <p>FRAUDULENT ACTIVITIES are highly monitored in our site and if fraud is detected VitaliSlim shall resort to all remedies available to us, and you shall be responsible for all costs and legal fees.</p>
+                    <p>This Agreement contains the complete terms and conditions that apply to you in joining, buying, and all other activities on our website. By using this site, you agree to be bound by these terms.</p>
+                    <h4>USE OF THE SITE</h4>
+                    <p>You must be 18 years or older to use our services. You are prohibited from posting false information, manipulating prices, or interfering with other users' listings.</p>
+                    <h4>PAYMENTS</h4>
+                    <p>VitaliSlim reserves the right to deny or cancel orders at its discretion, including for typographical errors or incorrect pricing.</p>
                     <h4>CONTENT OWNERSHIP</h4>
-                    <p>All content on our website is owned by us or our content suppliers. You agree not to copy content from our website without our permission. Any requests should be submitted to support@infinityhealthlabs.com.</p>
+                    <p>All content on our website is owned by us or our suppliers. You may not copy or use any content without written permission from support@infinityhealthlabs.com.</p>
                 ` 
             },
             privacy: { 
                 title: "Privacy Policy", 
                 content: `
-                    <h4>INTRODUCTION</h4>
-                    <p>Your privacy is very important to us. Our company collects information in different ways from Visitors and Subscribers who access the various parts of our Services. We have created this Privacy Policy to demonstrate our firm commitment to privacy and security.</p>
-                    <h4>REGISTRATION</h4>
-                    <p>Subscribers may be asked to provide certain personal information when they sign up for our Products or Services including name, address, telephone number, and billing information. This is used to manage accounts and for billing purposes.</p>
-                    <h4>COOKIES</h4>
-                    <p>A "cookie" is a small data file that can be placed on your hard drive. Our company may use cookies to collect, store, and track information for statistical purposes to improve products and services. You can usually change your browser settings to refuse all cookies.</p>
-                    <h4>CALIFORNIA PRIVACY RIGHTS</h4>
-                    <p>Under California Law SB 27, California residents have the right to receive information about third parties with whom we have shared information for marketing purposes. To make a request, email support@infinityhealthlabs.com with "California Privacy Request" in the subject line.</p>
-                    <h4>DATA SECURITY</h4>
-                    <p>While we make every effort to ensure the integrity and security of our network and systems, we cannot guarantee that our security measures will prevent third-party "hackers" from illegally obtaining this information.</p>
+                    <h4>DATA COLLECTION</h4>
+                    <p>We collect personal information such as name, address, and billing details to manage your account and process orders. We use cookies to improve your user experience.</p>
+                    <h4>SECURITY</h4>
+                    <p>We implement strict security measures to protect your data, though we cannot guarantee 100% prevention of illegal third-party access.</p>
+                    <h4>CALIFORNIA RIGHTS</h4>
+                    <p>California residents may request information regarding third-party sharing by emailing support@infinityhealthlabs.com with "California Privacy Request".</p>
                 ` 
             },
             shipping: { 
                 title: "Shipping Policy", 
                 content: `
-                    <h4>DELIVERY PROCESS</h4>
-                    <p>Your order will be automatically shipped after the order form is filled and payment is confirmed. Within 60 hours, you will receive an email with your shipping tracking ID.</p>
-                    <h4>FREQUENTLY ASKED QUESTIONS</h4>
+                    <h4>PROCESS</h4>
+                    <p>Orders are shipped automatically after payment confirmation. You will receive a tracking number within 60 hours.</p>
+                    <h4>ESTIMATED TIMES</h4>
                     <ul>
-                        <li><strong>Where can I receive my order?</strong> Anywhere you have a physical address (home or work).</li>
-                        <li><strong>How long will it take?</strong> Domestic packages typically arrive within 5-7 working days.</li>
-                        <li><strong>How much is delivery?</strong> The delivery service is on our side (Free Shipping).</li>
+                        <li><strong>USA:</strong> 5-7 business days.</li>
+                        <li><strong>International:</strong> 10-15 business days.</li>
                     </ul>
-                    <h4>INCORRECT ADDRESS</h4>
-                    <p>If you realize you accidentally ordered to an incorrect address, email us as soon as possible at support@infinityhealthlabs.com so we can make the changes before shipment.</p>
+                    <p>Shipping is currently FREE for all qualified orders today.</p>
                 ` 
             },
             returns: { 
                 title: "Refund Policy", 
                 content: `
-                    <h4>60-DAY RISK-FREE GUARANTEE</h4>
-                    <p>If you aren’t 100% satisfied with your purchase, let us know. You have 60 days after we ship your order to explore the benefits. If you decide the product is not for you, you can ask for your money back.</p>
-                    <h4>HOW TO GET A REFUND</h4>
-                    <p>To get a refund, you must send the supplement bottles back to us (even if empty). We do not support return shipping costs.</p>
+                    <h4>60-DAY GUARANTEE</h4>
+                    <p>If you aren't 100% satisfied, you can request a full refund within 60 days of the shipping date. Bottles must be returned to our warehouse.</p>
                     <h4>RETURN ADDRESS</h4>
                     <p>19655 East 35th Drive, Suite #100, Aurora, CO. 80011, USA.</p>
-                    <h4>STEPS TO FOLLOW</h4>
-                    <ul>
-                        <li>Ensure you are within the 60-day period from the shipment date.</li>
-                        <li>Fill in the Return and Refund Form.</li>
-                        <li>Send all bottles back to the Colorado address listed above.</li>
-                    </ul>
-                    <p>Refunds are processed in only a few days after we receive your package. For help, contact support@infinityhealthlabs.com.</p>
+                    <p>Please note that return shipping costs are the responsibility of the customer.</p>
                 ` 
             }
         };
