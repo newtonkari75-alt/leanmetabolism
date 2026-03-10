@@ -52,11 +52,13 @@
         .reveal { opacity: 0; transform: translateY(20px); transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1); }
         .reveal.active { opacity: 1; transform: translateY(0); }
         
-        .cta-card {
+        .cta-box {
             background: #ffffff;
             border-radius: 2rem;
-            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
-            border: 1px solid rgba(0,0,0,0.03);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.05);
+            border: 1px solid rgba(0,0,0,0.02);
+            padding: 2rem;
+            max-width: 480px;
         }
         
         .brand-bg { background-color: #239F47; }
@@ -69,7 +71,7 @@
         }
         .btn-shine:hover {
             transform: translateY(-2px);
-            box-shadow: 0 10px 20px rgba(35, 159, 71, 0.2);
+            box-shadow: 0 10px 20px rgba(35, 159, 71, 0.15);
             opacity: 0.95;
         }
 
@@ -98,9 +100,9 @@
             <div class="hero-overlay-img"></div>
             
             <div class="container mx-auto px-6 py-12 lg:py-20 hero-container">
-                <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                     
-                    <!-- Left Column: Text Content -->
+                    <!-- Left Column: All Text Content & CTA -->
                     <div class="lg:col-span-7 text-left reveal order-2 lg:order-1">
                         <!-- Rating Badge -->
                         <div class="bg-white/80 backdrop-blur shadow-sm border border-gray-100 rounded-full px-4 py-1.5 mb-8 inline-flex items-center gap-3">
@@ -149,45 +151,46 @@
                                 <span class="text-gray-700 font-semibold text-base">60-day risk-free guarantee</span>
                             </div>
                         </div>
-                    </div>
 
-                    <!-- Right Column: Visual & CTA Box -->
-                    <div class="lg:col-span-5 flex flex-col gap-6 reveal order-1 lg:order-2 items-center">
-                        <!-- Product Bottle -->
-                        <div class="relative w-full flex justify-center -mb-16 z-20">
-                            <img src="images/vitalislim1.png" 
-                                 alt="VitaliSlim Bottle" 
-                                 class="w-full max-w-[280px] h-auto drop-shadow-[0_35px_35px_rgba(0,0,0,0.15)] float-anim">
-                        </div>
-
-                        <!-- Country Selection Card -->
-                        <div class="cta-card w-full p-8 pt-20">
-                            <p class="text-center font-bold text-gray-400 uppercase tracking-widest text-[11px] mb-6">Choose your country:</p>
+                        <!-- Country Selection (Now here after the guarantee) -->
+                        <div class="cta-box border border-gray-100">
+                            <p class="font-bold text-gray-400 uppercase tracking-widest text-[11px] mb-5">Choose your country to activate offer:</p>
                             
-                            <div class="grid grid-cols-1 gap-3.5">
-                                <a href="https://mwebora.com/12234/375/7/??" class="btn-shine flex items-center justify-between px-6 py-4 brand-bg text-white rounded-xl font-bold text-sm">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                                <a href="https://mwebora.com/12234/375/7/??" class="btn-shine flex items-center justify-between px-5 py-3.5 brand-bg text-white rounded-xl font-bold text-sm">
                                     <span>United States</span>
                                     <i data-feather="chevron-right" class="w-4 h-4"></i>
                                 </a>
-                                <a href="https://mwebora.com/12234/375/7/??" class="btn-shine flex items-center justify-between px-6 py-4 brand-bg text-white rounded-xl font-bold text-sm">
+                                <a href="https://mwebora.com/12234/375/7/??" class="btn-shine flex items-center justify-between px-5 py-3.5 brand-bg text-white rounded-xl font-bold text-sm">
                                     <span>Canada</span>
                                     <i data-feather="chevron-right" class="w-4 h-4"></i>
                                 </a>
-                                <a href="https://mwebora.com/12234/375/7/??" class="btn-shine flex items-center justify-between px-6 py-4 brand-bg text-white rounded-xl font-bold text-sm">
+                                <a href="https://mwebora.com/12234/375/7/??" class="btn-shine flex items-center justify-between px-5 py-3.5 brand-bg text-white rounded-xl font-bold text-sm">
                                     <span>Australia</span>
                                     <i data-feather="chevron-right" class="w-4 h-4"></i>
                                 </a>
-                                <a href="https://mwebora.com/12234/375/7/??" class="btn-shine flex items-center justify-between px-6 py-4 brand-bg text-white rounded-xl font-bold text-sm">
+                                <a href="https://mwebora.com/12234/375/7/??" class="btn-shine flex items-center justify-between px-5 py-3.5 brand-bg text-white rounded-xl font-bold text-sm">
                                     <span>United Kingdom</span>
                                     <i data-feather="chevron-right" class="w-4 h-4"></i>
                                 </a>
                             </div>
 
-                            <div class="mt-8 flex justify-center items-center gap-5 opacity-40 grayscale hover:grayscale-0 transition-all">
+                            <div class="mt-6 flex items-center gap-5 opacity-40 grayscale">
                                 <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Visa_Inc._logo.svg" class="h-3" alt="Visa">
                                 <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg" class="h-5" alt="Mastercard">
                                 <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg" class="h-3.5" alt="Paypal">
                             </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Product Image Only -->
+                    <div class="lg:col-span-5 flex justify-center items-center reveal order-1 lg:order-2">
+                        <div class="relative flex justify-center items-center">
+                            <!-- Subtle Glow Background -->
+                            <div class="absolute w-[400px] h-[400px] brand-bg/5 rounded-full blur-[80px] -z-10"></div>
+                            <img src="images/vitalislim1.png" 
+                                 alt="VitaliSlim Bottle" 
+                                 class="w-full max-w-[340px] md:max-w-[420px] h-auto drop-shadow-[0_45px_45px_rgba(0,0,0,0.12)] float-anim">
                         </div>
                     </div>
                     
